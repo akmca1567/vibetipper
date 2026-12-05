@@ -39,6 +39,12 @@ In-app purchase product IDs used by the tip jar:
 
 Those products only resolve for the App Store listing above.
 
+## More of my work
+
+- [v100-quiet-cooling](https://github.com/akmca1567/v100-quiet-cooling): Parametric 3D-printed quiet cooling manifold for passive Tesla V100 PCIe cards.
+- [grok-bot-team](https://github.com/akmca1567/grok-bot-team): Sanitized public specs for the Grok Bot team I run daily.
+- [GitHub profile](https://github.com/akmca1567)
+
 ## License
 
 [MIT](LICENSE), Copyright 2026 akmca1567.
